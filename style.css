@@ -1,0 +1,377 @@
+*{
+    max-width: 900px;
+    margin: auto;
+    font-family: "Open Sans", sans-serif;
+}
+/* common style */
+.common-btn{
+    background-color: rgb(3, 82, 3);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border: none;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    margin-top:10px ;
+}
+nav button{
+    padding: 8px 15px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: green;
+    border: 1px solid green;
+    background-color: transparent;
+    border-radius: 5px;
+}
+nav button:hover{
+    color: white;
+    background-color: green;
+}
+/* header style */
+.hero-banner{
+    background-color: #9cbe9a;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    height: 100vh;
+}
+.hero-banner p{
+    color: rgb(241, 241, 228);
+    padding: 15px 0;
+    font-size: 1.5rem;
+}
+.hero-banner h1{
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom:20px ;
+}
+.hero-banner button:hover{
+    background-color: transparent;
+    border:1px solid green;
+    color: green;
+}
+
+/* pillar section css */
+.pillar-sec-parent h1{
+    font-size: 2rem;
+    font-weight: 800;
+}
+.pillar-sec{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+.pillar{
+    background-color: #f9f2f2;
+    border-radius: 10px;
+    padding: 15px;
+}
+.pillar h2{
+    padding: 14px 0;
+}
+.pillar p{
+    color:rgb(163, 163, 154);
+}
+
+/* vision section css */
+.vision-sec-parent{
+    margin:20px 0;
+}
+.vision-sec-parent h1{
+    font-size: 2rem;
+    font-weight: 800;
+}
+.vision-sec-parent>P{
+    color: rgb(183, 181, 181);
+    padding: 30px 0;
+}
+.card-vision{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.card{
+    padding: 30px 15px;
+    border-radius: 10px;
+}
+.card p{
+    padding: 20px 0;
+}
+.card-1{
+    padding: 30px;
+    border-radius: 10px;
+    background-color: rgb(165, 225, 249);
+    text-align: left;
+}
+.card-1 button{
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: rgb(29, 163, 216);
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: none;
+}
+.card-1 button:hover{
+    background-color: transparent;
+    color: rgb(47, 174, 223);
+    border: 1px solid rgb(47, 174, 223);
+}
+.card-2{
+    padding: 35px;
+    border-radius: 10px;
+    background-color: rgb(155, 236, 178);
+    text-align: left;
+}
+.card-2 button{
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: rgb(38, 216, 97);
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: none;
+}
+.card-2 button:hover{
+    background-color: transparent;
+    color: rgb(16, 164, 53);
+    border: 1px solid rgb(48, 208, 106);
+}
+.card-3{
+    padding: 30px;
+    border-radius: 10px;
+    background-color: rgb(248, 252, 162);
+    text-align: left;
+}
+.card-3 button{
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: rgb(213, 235, 91);
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: none;
+}
+.card-3 button:hover{
+    background-color: transparent;
+    color: rgb(188, 218, 14);
+    border: 1px solid rgb(215, 239, 63);
+}
+.chief-adviser-sec-parent{
+    background-color: #d5d1d1;
+    background-image: url("./images/quote-bg.png");
+    background-repeat: no-repeat;
+    background-position-y: -3px;
+    margin:20px 0;
+    border-radius: 10px;
+   padding-left: 20px;
+   height: 180px;
+}
+.chief-adviser-sec-parent p{
+    color: rgb(122, 119, 119);
+}
+.chief-first-child{
+    padding: 20px 0;
+}
+/* news section css */
+.news{
+    margin: 40px 0;
+}
+.news h1{
+    font-size: 2rem;
+    font-weight: 800;
+}
+.news p{
+    padding: 20px 0;
+    color:rgb(122, 119, 119) ;
+}
+/* satelite section css */
+.satelite-parent-sec{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 0;
+    /* padding:0 30px; */
+    background-color: aliceblue;
+    width: 100%;
+    height: 500px;
+    border-radius: 15px;
+}
+.satelite-first-child img{
+   border-radius: 20px;
+    padding-left: 10px;
+}
+.satelite-secd-child{
+    padding-right: 10px;
+}
+.satelite-secd-child h2{
+    padding: 10px 0;
+}
+.satelite-secd-child p{
+    color: rgb(122, 119, 119);
+}
+.satelite-secd-child-p{
+    padding: 20px 0;
+}
+.satelite-secd-child button{
+    padding: 8px 25px;
+}
+.satelite-secd-child button:hover{
+    color: green;
+    background-color: transparent;
+    border:1px solid green;
+}
+.secd-satelite{
+    padding-left: 30px;
+}
+.secd-satelite-img{
+    padding-right: 30px;
+}
+/* donate section css */
+.donate{
+    text-align: center;
+    margin: 30px o;
+}
+.donate h1{
+    font-size: 2rem;
+    font-weight: 800;
+}
+.donate p{
+    margin-bottom: 30px;
+    color: rgb(122, 119, 119);
+}
+.amount-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin: 20px 0;
+    /* background-color: rgb(122, 119, 119); */
+}
+.amount-card1{
+    border: 1px solid rgb(126, 234, 210);
+    border-radius: 10px;
+    background-color: #d5d1d1;
+    padding: 20px;
+}
+.amount-card1:hover{
+    background-color: #8beee6;
+}
+.amount-card2{
+    border: 1px solid rgb(126, 234, 210);
+    border-radius: 10px;
+    background-color: #8beee6;
+    padding: 20px;
+}
+.amount-card3{
+    border: 1px solid rgb(126, 234, 210);
+    border-radius: 10px;
+    background-color: #d5d1d1;
+    padding: 20px;
+}
+.amount-card3:hover{
+    background-color: #8beee6;
+}
+.amount-card4{
+    border: 1px solid rgb(126, 234, 210);
+    border-radius: 10px;
+    background-color: #d5d1d1;
+    padding: 20px;
+}
+.amount-card4:hover{
+    background-color: #8beee6;
+}
+.donate-last-child{
+    text-align: center;
+}
+.donate-last-child p{
+    background-color: rgb(172, 169, 169);
+    padding: 20px 0;
+}
+.donate-btn{
+    margin: 30px 0;
+}
+.donate-btn:hover{
+    color: green;
+    background-color: transparent;
+    border: 1px solid green;
+}
+/* subscribtion section css */
+.subscribtion-parent-sec{
+    background-color: #b5ebe6;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+.subscribtion-first-child{
+    text-align: center;
+}
+.subscribtion-first-child h1{
+    font-size: 2rem;
+    font-weight: 800;
+}
+.subscribtion-first-child p{
+    margin: 20px 0;
+}
+.subscribe-box{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    width: 500px;
+    margin: 0 auto;
+    border-radius: 50px;
+}
+.subscribe-box input{
+    border: none;
+    outline: none;
+    padding-left: 20px;
+}
+input{
+    flex: 1;
+}
+button{
+    border: none;
+    border-radius: 0 50px 50px 0;
+    padding: 18px 35px;
+    background-color: green;
+    color: white;
+}
+/* footer section css */
+footer{
+    text-align: center;
+}
+footer h1{
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 20px 0;
+}
+.footer-icon{
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   flex-wrap: wrap;
+   margin: 20px 0;
+
+   gap: 20px;
+}
+.footer-icon i{
+    margin: 0px;
+}
